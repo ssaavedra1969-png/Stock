@@ -149,6 +149,9 @@ guardar. El Excel compartido no se modifica.
 
 ## Documentación
 
+- [docs/manual-usuario.pdf](./docs/manual-usuario.pdf): instructivo para el uso
+  operativo del sistema.
+- [docs/manual-usuario.md](./docs/manual-usuario.md): fuente editable del manual.
 - [AYUDA-MEMORIA.md](./AYUDA-MEMORIA.md): arquitectura, desarrollo y notas de
   continuidad.
 - [docs/continuidad-inicio-movimientos-2026-11-07.md](./docs/continuidad-inicio-movimientos-2026-11-07.md):

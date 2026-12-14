@@ -328,8 +328,8 @@ de esta guía.
     hojas y, sabiendo el largo esperado por proveedor (**LCE 6, AVE 7, SPO 5**), elige el que
     tiene el largo correcto. Regex LCE ahora tolera **dígitos separados por espacios y guion
     largo**: `N° 0 0 02 -00 1 1 2 2 8 4` → `112284`.
-  - `extractNeto(text1, company, remito, pesoKg)`: banda `[28.000, 45.000]` kg (arena ~35 tn,
-    piedra con semi ~40 tn) y exige **cercanía ±2.000 kg** al Peso Neto de balanza.
+  - `extractNeto(text1, company, remito, pesoKg)`: banda `[20.000, 60.000]` kg
+    (`RANGO_PESO`) y exige **cercanía ±2.000 kg** al Peso Neto de balanza.
   - `parseNum` reescrito: maneja dos comas de miles (`40,920,00` → 40920), `36.480`, `36 480`,
     `1.234,56`, etc.
   - `revisarRegistro(rec)` (NUEVO) → `{ campo: motivo }` para pintar en rojo.
@@ -349,7 +349,7 @@ de esta guía.
   antigua `LECTURA/procesar_tickets.py` no es el motor de `/tickets`; para la lectura web no se
   necesita instalar Python ni Tesseract.
 - **Validación visual** (`revisarRegistro`, en `extract.mjs`): marca en rojo
-  - sin dato (`N/D`), Neto/Peso Neto fuera de `RANGO_PESO` (hoy `[28.000, 45.000]`),
+  - sin dato (`N/D`), Neto/Peso Neto fuera de `RANGO_PESO` (hoy `[20.000, 60.000]`),
   - Material no habitual, Patente con formato inválido, Remito con largo distinto al del
     proveedor, Fecha inválida o fuera de rango (±90 días desde hoy).
 - **QA** (`_qa/`): `render_browser.mjs` (renderiza PDFs con **pdf.js**, el mismo motor del
@@ -432,9 +432,9 @@ ALONSO→AH702XX · RODRIGUEZ MATIAS→AH784OX · WILBERGER→AH784OW.
 #### Pendiente de decidir (mañana)
 
 1. **Confirmar las 3 patentes nuevas** para cargarlas en `base.mjs`.
-2. **Rango de pesos**: el usuario dijo 34.000–37.000 kg, pero VIVAS (semi) transporta ~40.000 kg
-   de piedra. Hoy `RANGO_PESO = [28000, 45000]` para no marcarlo en rojo. Definir si el rango
-   debe ser por material/chofer o queda ancho.
+2. **Rango de pesos**: rango ampliado a `RANGO_PESO = [20000, 60000]` para aceptar cargas
+   mayores sin marcar falsos "fuera de lo normal" (antes tope 45.000, mínimo 28.000). Revisar
+   si conviene un rango por material/chofer más adelante.
 3. **Neto en SPO**: confirmar que `N/D` es correcto (el remito de SPO no trae kg).
 4. Reprocesar los ~33 archivos nuevos (se abortó el harness) y revisar registro por registro.
 
