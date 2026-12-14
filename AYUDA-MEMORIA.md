@@ -1,6 +1,6 @@
 # AYUDA MEMORIA — FALPAT Stock
 
-_Última actualización: 2026-11-08. Informes gerenciales y filtro de productos por descripción publicados; ver [continuidad de hoy](./docs/continuidad-informes-2026-11-08.md) y el antecedente de [Inicio y Movimientos](./docs/continuidad-inicio-movimientos-2026-11-07.md)._
+_Última actualización: 2026-12-14. Rango OCR ampliado a 20–60 t, publicado pero pendiente de prueba integral en dev; ver [continuidad del cambio](./docs/continuidad-rango-pesos-2026-12-14.md) y su plan de vuelta atrás. Antecedentes: [informes](./docs/continuidad-informes-2026-11-08.md) e [Inicio y Movimientos](./docs/continuidad-inicio-movimientos-2026-11-07.md)._
 
 ---
 
@@ -961,3 +961,4 @@ conocimiento con tablas canónicas de Razón Social y Material.
    tras comprobar la identidad del movimiento.
 7. Para validar cambios, ejecutar lint en los archivos modificados y `npm run build`; no correr
    build y servidor dev simultáneamente en el mismo directorio `.next`.
+8. Para el cambio de rango 20–60 t, seguir [continuidad-rango-pesos-2026-12-14.md](./docs/continuidad-rango-pesos-2026-12-14.md); si hay que volver atrás, usar `git revert` o `git restore` desde `5ba9ce999d5ed83253b29bb344ae589f7f7781cf`, nunca `reset --hard` ni `push --force`.
