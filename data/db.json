@@ -1,6 +1,24 @@
 {
   "records": [
     {
+      "id": "254a6bcd-47ac-47e3-8c39-012bf14e6cc3",
+      "createdAt": "2026-12-15T16:22:07.914Z",
+      "carga": "Entrada",
+      "producto": "CEMENTO",
+      "codigoProducto": "",
+      "fechaRemito": "2026-12-03T12:00:00.000Z",
+      "patente": "AB781NE",
+      "chofer": "GABICA FERNANDO",
+      "nroRemitoProveedor": "275233",
+      "nroRemitoFalpat": "",
+      "pesoProveedor": "34.54 tn",
+      "pesoBalanza": "34.88 tn",
+      "planta": "Lujan",
+      "proveedor": "CEMENTO AVELLANEDA",
+      "cliente": "",
+      "razonSocial": "ALMAJO NORTE"
+    },
+    {
       "id": "ebacf573-8226-45f1-9369-ca29966b6417",
       "createdAt": "2026-12-15T16:17:21.095Z",
       "carga": "Entrada",
