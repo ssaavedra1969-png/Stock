@@ -1,6 +1,24 @@
 {
   "records": [
     {
+      "id": "51b84b0b-5bf0-4f80-bd0b-79bf2b9ad0bb",
+      "createdAt": "2026-12-16T11:02:50.353Z",
+      "carga": "Entrada",
+      "producto": "ARENA MODULO 1.8-1.9",
+      "codigoProducto": "",
+      "fechaRemito": "2026-12-04T12:00:00.000Z",
+      "patente": "AG266CJ",
+      "chofer": "GARCIA CRISTIAN",
+      "nroRemitoProveedor": "66417",
+      "nroRemitoFalpat": "",
+      "pesoProveedor": "36.1 tn",
+      "pesoBalanza": "36.86 tn",
+      "planta": "Lujan",
+      "proveedor": "SPOSITO",
+      "cliente": "",
+      "razonSocial": "ARENERA CANELONES"
+    },
+    {
       "id": "61a1c538-380b-4c7b-b344-61a14b56656c",
       "createdAt": "2026-12-15T19:49:20.932Z",
       "carga": "Entrada",
